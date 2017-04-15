@@ -34,6 +34,8 @@ Type: Object (not spawnable)
 
 Function: Can be set inside a GameEvent, the GameEventBehavior goal is the purely scripted part of the event, example I have a quest and the goal of this quest is to getting 5 apples, so I can store number of apples pickup inside this object. 
 
+![GameEventBehavior](https://github.com/Maxwell21/CT_GameEventSystem/blob/master/Wiki_Img/CT_GameEventSystem-CreateGameEventBehavior.gif)
+
 ### GameEventComponent
 Type: ActorComponent
 
