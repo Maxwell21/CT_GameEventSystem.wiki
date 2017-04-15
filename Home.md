@@ -12,7 +12,7 @@ in the "GameplayTags" part on the "Gameplay Tag table list" property.
 Tips: I always use "GES" as first category of my tags path.
 example : GES.Event1.Status.Open or GES.Event4.Custom.Selected
 
-![](https://github.com/Maxwell21/CT_GameEventSystem/blob/master/Wiki_Img/CT_GameEventSystem-CreateTags.gif)
+![CreateTags](https://github.com/Maxwell21/CT_GameEventSystem/blob/master/Wiki_Img/CT_GameEventSystem-CreateTags.gif)
 
 ## How it's work 
 The plugin provide you 5 main objects
@@ -26,6 +26,8 @@ The plugin provide you 5 main objects
 Type: DataAsset
 
 Function: Contains all information of an event, like what is require for being activated or what is the status for being status complete, or when the GameEvent is complete it can automatically try activate anothers. 
+
+![CreateGameEvent](https://github.com/Maxwell21/CT_GameEventSystem/blob/master/Wiki_Img/CT_GameEventSystem-CreateGameEvent.gif)
 
 ### GameEventBehavior
 Type: Object (not spawnable)
