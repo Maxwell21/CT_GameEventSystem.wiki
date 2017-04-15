@@ -51,4 +51,4 @@ Type: Actor
 Function: Contain a GameEventContainer and it's the only object manipulator of the Container and their GameEvent.
 Can try activate GameEvent, add custom tags to a GameEvent and more.
 
-
+![GameEventManager-GameEventContainer](https://github.com/Maxwell21/CT_GameEventSystem/blob/master/Wiki_Img/CT_GameEventSystem-CreateGameEventContainer-CreateGameEventManager.gif)
