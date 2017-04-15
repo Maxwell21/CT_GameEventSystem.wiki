@@ -12,6 +12,8 @@ in the "GameplayTags" part on the "Gameplay Tag table list" property.
 Tips: I always use "GES" as first category of my tags path.
 example : GES.Event1.Status.Open or GES.Event4.Custom.Selected
 
+![](https://github.com/Maxwell21/CT_GameEventSystem/blob/master/Wiki_Img/CT_GameEventSystem-CreateTags.gif)
+
 ## How it's work 
 The plugin provide you 5 main objects
 - GameEvent
